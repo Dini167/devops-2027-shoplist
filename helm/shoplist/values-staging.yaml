@@ -1,0 +1,6 @@
+# values-staging.yaml - the staging environment
+frontend:
+  nodePort: 30081
+
+backup:
+  enabled: false
